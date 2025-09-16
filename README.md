@@ -11,8 +11,12 @@ Optional peak annotation is supported via [ChIPseeker](https://bioconductor.org/
 - R (≥ 4.1)
 - Packages: `data.table`, `DiffBind`, `ggplot2`, `edgeR`  
     (optional: `ChIPseeker`, `TxDb.*`, `org.*` for annotation)
+- Before running differential analysis, you need to call peaks for each sample using **MACS2**. 
+This repository provides a script to do this: **callpeak.sh**
 
 ---
+
+
 
 ## Input
 
